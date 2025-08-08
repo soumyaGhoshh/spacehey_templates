@@ -1,0 +1,220 @@
+<!-- (c) Layout created by aoife☆ (https://layouts.spacehey.com/layout?id=39825) -->
+
+<style>
+body{
+background-image: url(https://i.pinimg.com/originals/a3/7c/2a/a37c2a6371602f3c162610a9f3c84428.jpg);
+background-repeat: no-repeat;
+background-attachment: fixed;
+background-size: cover;
+}
+
+* {cursor: url(https://cur.cursors-4u.net/games/gam-12/gam1113.cur), auto;}
+
+p,h1,h2,h3,h4,h5 {
+       font-family: 'segoe ui';
+}
+
+main {
+       background: transparent;
+}
+
+/* colors for the table headings on the left */
+.profile .contact .heading, .profile .table-section .heading, .home-actions .heading {
+     background-image: linear-gradient(darkseagreen, steelblue);
+     color: white;
+}
+
+/* edit profile / user is your friend */
+.profile-info {
+    background-color: #fff;
+    background-color: rgba(255,255,255,0.5);
+    border: 2px solid rgba(70, 130, 180,0.4);
+    border-radius: 5px;
+    box-shadow: 0px 0px 14px black;
+}
+
+/* colors for table cell background (by default spacehey has a separate color for :first-child) */
+.profile .table-section .details-table td {
+     background-color: #ff0099;
+     background-image: linear-gradient(lightsteelblue, #739cbf, #739cbf, #739cbf);
+     color: white;
+}
+
+/* friends comments - friend's name */
+.comments-table td:first-child{
+    background-color: rgba(70, 130, 180,0.5);
+}
+
+/*friends comments- comment */
+.comments-table td {
+    background-color: rgba(143, 188, 143, 0.5);
+}
+
+/* interests and links */
+.profile .table-section {
+    background-color: #fff;
+    background-color: rgba(255,255,255,0.5);
+    border: 2px solid rgba(70, 130, 180,0.4);
+    border-radius: 5px;
+    box-shadow: 0px 0px 14px black;
+}
+
+/* headings on the right */
+.profile .blurbs .heading, .profile .friends .heading {
+     background-image: linear-gradient(darkseagreen, steelblue);
+     color: white;
+}
+
+/* mood and view my */
+.profile .mood{
+    padding-top: 5px;
+    padding-left: 5px;
+    box-shadow: 0px 0px 14px black;
+    background-color: #fff;
+    background-color: rgba(255,255,255,0.5);    
+    border-radius: 5px;
+     border-style: outset;
+     border-width: 1px;
+     border: 2px solid rgba(70, 130, 180,0.4);
+     margin-bottom: 20px;
+    box-shadow: 0px 0px 14px black;
+}
+
+/* blog entries */
+.blog-preview{
+    background-color: #fff;
+    background-color: rgba(255,255,255,0.5);
+    border: 2px solid rgba(70, 130, 180,0.4);
+    border-radius: 5px;
+    box-shadow: 0px 0px 14px black;
+    padding: 8px;
+}
+
+nav .links {
+     background-image: linear-gradient(steelblue, darkseagreen);
+     border: 3px solid rgba(70, 130, 180,0.4);
+     border-radius: 8px;
+     box-shadow: 0px 0px 14px black;      
+}
+
+nav .top {
+     background-image: linear-gradient(darkseagreen, steelblue);
+     border: 3px solid rgba(70, 130, 180);
+     border-radius: 8px;
+     box-shadow: 0px 0px 14px black;      
+}
+
+footer {
+    background-image: linear-gradient(darkseagreen, steelblue, steelblue);
+    color: white;
+    border: 3px solid rgba(70, 130, 180,0.4);
+    border-radius: 8px;
+    box-shadow: 0px 0px 14px black;
+}
+
+.blurbs {
+    background-color: #fff;
+    background-color: rgba(255,255,255,0.5);
+    border: 2px solid rgba(70, 130, 180,0.4);
+    border-radius: 5px;
+    box-shadow: 0px 0px 14px black;
+}
+
+.contact {
+    background-color: #fff;
+    background-color: rgba(255,255,255,0.5);
+    border: 2px solid rgba(70, 130, 180,0.4);
+    border-radius: 5px;
+    box-shadow: 0px 0px 14px black;
+}
+
+.profile .friends {
+    background-color: #fff;
+    background-color: rgba(255,255,255,0.5);
+    border: 2px solid rgba(70, 130, 180,0.4);
+    border-radius: 5px;
+    box-shadow: 0px 0px 14px black;
+    margin-bottom: 10px
+}
+
+/* profile pic, details, etc box*/
+.general-about {
+    padding: 10px 10px 14px 10px;
+    display: flex;
+    height: 400px;
+    padding: 10px 10px 14px 10px;
+    display: flex;
+    height: 180px;
+    color: black;
+    background-color: rgba(255,255,255,0.5);
+    border: 2px solid rgba(70, 130, 180,0.4);
+    border-radius: 5px;
+    box-shadow: 0px 0px 14px black;
+    margin-bottom: 10px;
+}
+
+span[itemprop="name"] h1 {
+    background-image: linear-gradient(darkseagreen, steelblue);
+    color: white;
+    border: 2px solid rgba(70, 130, 180);
+    border-radius: 6px;
+    box-shadow: 0px 0px 14px black;
+    margin: 0px 0px 0px 0px;
+    padding: 2px;
+}
+
+:root {
+    --light-gray: #f2f0f0;
+    --gray: #e3e3e3;
+    --dark-gray: #919191;
+    --darker-gray: #545454;
+    --logo-blue: #1D4ED8;
+    --darker-blue: darkcyan;
+    --lighter-blue: #60A5FA;
+    --even-lighter-blue: #BFDBFE;
+    --lightest-blue: #DBEAFE;
+    --red: #FF0000;
+    --dark-orange: steelblue;
+    --light-orange: steelblue;
+    --even-lighter-orange:  darkseagreen;
+    --strange-yellow: #dbae2e;
+    --green: #34D399;
+    --light-green: #E6F8DD;
+    --medium-green: #A0C99C;
+    --dark-green: #059669;
+    accent-color: #1D4ED8;
+    accent-color: var(--logo-blue);
+}
+
+profile .blurbs .section h4 {
+    color: steelblue !important;
+}
+
+/* friend names */
+.profile .friends .person p {
+    color: darkcyan;
+    text-decoration: underline;
+}
+
+/* friend count colour*/
+.count {
+   color: darkcyan;
+   text-decoration: underline;
+}
+
+/* hide spacehey url */
+.profile .url-info {
+    display: none;
+}
+
+</style>
+
+this is where u can write ur about me and put ur blinkies!!
+
+<!-- this is the wii cursor! -->
+<a href="https://www.cursors-4u.com/cursor/2010/05/08/wii-pointer-1-tilt-normal.html" target="_blank" title="Wii Pointer #1 Tilt Normal"><img src="https://cur.cursors-4u.net/cursor.png" alt="Wii Pointer #1 Tilt Normal" style="position:absolute; top: 0px; right: 0px;"/></a>
+
+<!-- music is optional ^w^ -->
+<iframe width="0" height="0" src="https://www.youtube.com/embed/DP3rDP02lE0?autoplay=1&loop=1&playlist=DP3rDP02lE0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy" data-ruffle-polyfilled="">
+
+</iframe>
